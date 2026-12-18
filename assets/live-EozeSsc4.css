@@ -1,0 +1,1 @@
+.flight.live{height:330vh}#live{opacity:0;transition:opacity .9s}#live.on{opacity:1}.live .stage{background:#8f8e93}html:not(.js) .live .stage{background:var(--ink)}
