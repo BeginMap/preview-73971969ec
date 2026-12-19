@@ -5,17 +5,18 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#8f8e93">
+  <meta name="theme-color" content="#0d0d0e">
   <meta name="robots" content="noindex">
+  <meta name="description" content="מכללת בגין באילת: שנתיים לדיפלומת הנדסאי אלקטרוניקה ומחשבים, ואחריהן שירות בחיל האוויר.">
   <title>מכללת בגין באילת | הנדסאי אלקטרוניקה ומחשבים</title>
   <link rel="icon" type="image/png" href="./img/emblem-96.png">
-  <link rel="preload" as="image" href="./live/poster_tall.webp" media="(max-aspect-ratio: 4/5)">
-  <link rel="preload" as="image" href="./live/poster_wide.webp" media="(min-aspect-ratio: 4/5)">
+  <link rel="preload" as="image" href="./live/bunker/poster_tall.webp" media="(max-aspect-ratio: 4/5)">
+  <link rel="preload" as="image" href="./live/bunker/poster_wide.webp" media="(min-aspect-ratio: 4/5)">
   <script>document.documentElement.classList.add("js", "wired")</script>
-  <script type="module" crossorigin src="./assets/live-CGXXLkdl.js"></script>
+  <script type="module" crossorigin src="./assets/live-Cc_T-nmm.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/reins-BnF1GyXP.js">
   <link rel="stylesheet" crossorigin href="./assets/reins-Dc0ObC2y.css">
-  <link rel="stylesheet" crossorigin href="./assets/live-EozeSsc4.css">
+  <link rel="stylesheet" crossorigin href="./assets/live-B-VvP7jC.css">
 </head>
 <body>
   <header class="top home">
@@ -23,22 +24,96 @@
   </header>
 
   <main id="top">
-    <!-- the first screen as a living scene: the browser draws the connector itself, every frame (src/live/scene.ts). The big words stand in the scene; the same words are here as text for screen readers -->
-    <section class="flight live" id="flight">
+    <!-- the hangar, drawn live by the browser (src/live/bunker.ts). The words of each stop are printed in the scene itself: on cables, nameplates,
+         the board of the chip and the two red tags. The same words are here as text for screen readers and for browsers that cannot draw the scene -->
+    <section class="flight live hangar" id="flight">
       <div class="stage">
-        <!-- the first picture of the scene, there at once; the living scene fades in over it when it is ready, and stays away where the browser cannot draw it -->
-        <picture><source media="(min-aspect-ratio: 4/5)" srcset="live/poster_wide.webp"><img class="poster" src="./live/poster_tall.webp" alt="" decoding="async" fetchpriority="high"></picture>
+        <picture><source media="(min-aspect-ratio: 4/5)" srcset="live/bunker/poster_wide.webp"><img class="poster" src="./live/bunker/poster_tall.webp" alt="" decoding="async" fetchpriority="high"></picture>
         <canvas id="live" aria-hidden="true"></canvas>
         <div class="say hero on" id="hero">
-          <h1 class="vh">גם דיפלומה. גם ניסיון.</h1>
-          <p>שנתיים של לימודים לדיפלומת הנדסאי אלקטרוניקה ומחשבים, ואחריהן שירות חובה וקבע בחיל האוויר. מתחילים מהבסיס.</p>
+          <h1>גם דיפלומה. גם ניסיון.</h1>
+          <p>מכללת בגין באילת: שנתיים לדיפלומת הנדסאי אלקטרוניקה ומחשבים, ואחריהן שירות בחיל האוויר.</p>
           <div class="acts"><span class="hint">גללו למטה<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v15M5.5 12.8 12 19.3l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span></div>
         </div>
-        <div class="say basis">
-          <h2>לא למדתם אלקטרוניקה?</h2>
-          <p>אפשר גם בלי מגמה טכנולוגית. הלימודים מתחילים מהבסיס. ובלי מגמה: מבחן השלמה חיצוני.</p>
-        </div>
+        <div class="say"><h2>מכללה בתוך תיכון בגין</h2><p>מכללת בגין נמצאת בתוך תיכון בגין באילת. לומדים בה שנתיים, בכיתות י״ג וי״ד, לדיפלומת הנדסאי אלקטרוניקה ומחשבים.</p></div>
+        <div class="say"><h2>בלי מגמה טכנולוגית? אפשר</h2><p>אפשר להגיע גם בלי מגמה טכנולוגית: הלימודים מתחילים מהבסיס. אם לא למדתם במגמה, לדיפלומה תצטרכו גם מבחן השלמה חיצוני.</p></div>
+        <div class="say"><h2>כיתה י״ג</h2><p>בכיתה י״ג לומדים הנדסת חשמל, אלקטרוניקה אנלוגית וספרתית, מיקרו־בקרים, תכנות, מערכות תקשורת, מתמטיקה ואנגלית. 40 שעות בשבוע, 12 מהן במעבדה.</p></div>
+        <div class="say"><h2>כיתה י״ד</h2><p>בכיתה י״ד: מעגלים אלקטרוניים, מערכות בקרה, תקשורת מחשבים, עיבוד אותות, <bdi>VHDL</bdi> ו־<bdi>Python</bdi>. 381 שעות מעבדה, 188 שעות לפרויקט גמר, ובסוף הגנה.</p></div>
+        <div class="say"><h2><bdi>80%</bdi> במימון חיל האוויר, שירות וקבע בתמורה</h2><p>חיל האוויר מממן <bdi>80%</bdi> משכר הלימוד למועמדות ולמועמדים המתאימים. בתמורה: שירות חובה בחיל האוויר ואז קבע, לפי כללי צה״ל.</p></div>
+        <div class="say"><h2>אחרי הלימודים: המערך הטכני</h2><p>אחרי הלימודים משרתים במערך הטכני של חיל האוויר, שמתחזק את המטוסים והמערכות. השיבוץ נקבע לפי צורכי החיל. אפשר לכתוב למכללה בוואטסאפ.</p></div>
       </div>
+    </section>
+
+    <section class="answers" id="answers" tabindex="-1">
+      <h2>מה חשוב לדעת</h2>
+
+      <details data-wire="red" open>
+        <summary><h3>מה זה הנדסאי?</h3><i class="cord"></i></summary>
+        <div class="a"><p>הנדסאים והנדסאיות הם אנשי מקצוע בתחום הטכנולוגי. לומדים שנתיים אחרי התיכון, עומדים בבחינות ומגינים על פרויקט גמר.</p><p>את הדיפלומה מעניק משרד החינוך. זו דיפלומה מקצועית, לא תואר אקדמי.</p><p>עם הדיפלומה אפשר להירשם במרשם ההנדסאים והטכנאים המוסמכים.</p></div>
+      </details>
+      <details data-wire="black">
+        <summary><h3>מה לומדים?</h3><i class="cord"></i></summary>
+        <div class="a two">
+          <div><h4>כיתה י״ג</h4><p>הנדסת חשמל, אלקטרוניקה אנלוגית וספרתית, מיקרו־בקרים, תכנות, מערכות תקשורת, מתמטיקה ואנגלית. 40 שעות בשבוע, 12 מהן במעבדה.</p></div>
+          <div><h4>כיתה י״ד</h4><p>מעגלים אלקטרוניים, מערכות בקרה, תקשורת מחשבים, עיבוד אותות, השפות <bdi>VHDL</bdi> ו־<bdi>Python</bdi>, ופרויקט גמר.</p></div>
+          <p class="fine">הפירוט לפי תוכנית הלימודים של משרד החינוך, וייתכנו בו שינויים.</p>
+        </div>
+      </details>
+      <details data-wire="yellow">
+        <summary><h3>אפשר להגיע בלי מגמה טכנולוגית?</h3><i class="cord"></i></summary>
+        <div class="a"><p>כן. הלימודים מתחילים מהבסיס. אם לא למדתם במגמה טכנולוגית, כדי לקבל את הדיפלומה תצטרכו לעבור גם מבחן השלמה חיצוני, לפי כללי משרד החינוך.</p></div>
+      </details>
+      <details data-wire="white">
+        <summary><h3>מי יכול ללמוד כאן?</h3><i class="cord"></i></summary>
+        <div class="a"><p>בוגרות ובוגרים של כל בתי הספר התיכוניים באילת, לא רק של תיכון בגין. את תנאי הקבלה המעודכנים אפשר לברר במכללה.</p></div>
+      </details>
+      <details data-wire="yellow">
+        <summary><h3>צריך לעבור לעיר אחרת?</h3><i class="cord"></i></summary>
+        <div class="a"><p>לא. לומדים בתיכון בגין, כאן באילת. צוות ההוראה מגיע מאילת ומכל הארץ, ובמהלך הלימודים יוצאים לסיורים שנותנים הצצה לעולם ההנדסה.</p></div>
+      </details>
+      <details data-wire="blue">
+        <summary><h3>מגיעים ממסלול פלדה כחולה?</h3><i class="cord"></i></summary>
+        <div class="a"><p>במסלול ״פלדה כחולה״ מתחילים את הדרך כבר בתיכון בגין, וממנו אפשר להמשיך למכללה.</p></div>
+      </details>
+      <details data-wire="red">
+        <summary><h3>כמה זה עולה?</h3><i class="cord"></i></summary>
+        <div class="a"><p>חיל האוויר מממן <bdi>80%</bdi> משכר הלימוד למועמדות ולמועמדים המתאימים, בחוזה מימון במסגרת מסלול העתודה הטכנולוגית. בתמורה, הלימודים מחייבים שירות חובה ושירות קבע בחיל האוויר.</p><p>את יתרת הסכום, ואם יש תשלומים נוספים, כדאי לברר מול המכללה לפני ההרשמה.</p></div>
+      </details>
+      <details data-wire="black">
+        <summary><h3>מה ההתחייבות?</h3><i class="cord"></i></summary>
+        <div class="a"><p>הלימודים מחייבים שירות חובה בחיל האוויר, ואחריו שירות קבע, לפי כללי צה״ל. את אורך ההתחייבות מבררים לפני החתימה.</p></div>
+      </details>
+      <details data-wire="yellow">
+        <summary><h3>מה עושים בחיל האוויר?</h3><i class="cord"></i></summary>
+        <div class="a"><p>משרתים במערך הטכני, שאחראי לתחזוקת המטוסים והמערכות. אי אפשר להבטיח תפקיד או בסיס מסוימים. השיבוץ נקבע לפי צורכי החיל.</p></div>
+      </details>
+      <details data-wire="white">
+        <summary><h3>ומה אחרי השחרור?</h3><i class="cord"></i></summary>
+        <div class="a"><p>יוצאים עם מקצוע, דיפלומה וניסיון, שיכולים להתאים להייטק, לתעשייה הביטחונית ולתעופה.</p><p>אפשר גם להמשיך ללימודים אקדמיים. יש מוסדות שנותנים נקודות זכות על לימודי ההנדסאי. כל מוסד קובע כמה, גם לפי ההישגים שלכם.</p></div>
+      </details>
+      <details data-wire="blue">
+        <summary><h3>מישהו כבר סיים כאן?</h3><i class="cord"></i></summary>
+        <div class="a"><p>כן. המחזור הראשון סיים ביוני 2026, אחרי הגנה על פרויקטי הגמר.</p></div>
+      </details>
+      <details data-wire="red">
+        <summary><h3>מתי נרשמים?</h3><i class="cord"></i></summary>
+        <div class="a"><p>את מועדי ההרשמה המעודכנים מקבלים מהמכללה. אפשר לשאול בטלפון או בוואטסאפ.</p></div>
+      </details>
+      <details data-wire="black">
+        <summary><h3>איך ההרשמה קשורה לגיוס?</h3><i class="cord"></i></summary>
+        <div class="a"><p>מגיעים למכללה ישר אחרי כיתה י״ב. ההרשמה היא גם בקשה לדחיית שירות, ואת מספר המקומות במסלול מאשר צה״ל.</p></div>
+      </details>
+      <div class="dock" id="dock" aria-hidden="true"><i></i><b></b></div>
+    </section>
+
+    <section class="ask" id="ask">
+      <h2>נשארה שאלה?</h2>
+      <a class="num" href="#"><bdi dir="ltr">•••-•••-••••</bdi></a>
+      <div class="acts">
+        <a class="plug brass" href="#"><b>להתקשר</b><u></u></a>
+        <a class="plug" href="https://wa.me/••••••••••••?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D%20%D7%91%D7%9E%D7%9B%D7%9C%D7%9C%D7%AA%20%D7%91%D7%92%D7%99%D7%9F." rel="noopener"><b>לכתוב למכללה בוואטסאפ</b><u></u></a>
+      </div>
+      <footer><img src="./img/emblem-192.png" width="96" height="96" alt="סמל בית הספר הטכני" loading="lazy"><p>תיכון בגין, אילת</p><p>האתר נבנה על ידי תלמיד בתיכון בגין עבור המכללה. זה אינו אתר רשמי של חיל האוויר.</p></footer>
     </section>
   </main>
 </body>
